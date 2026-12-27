@@ -1,0 +1,41 @@
+run,action,minute,reason,outcome
+R01,go on,,No trigger in available samples,good
+R02,go on,,No trigger in available samples,good
+R03,go on,,No trigger in available samples,good
+R04,stop,4,/v1/playback 5xx (1/1198 vs 5/121),bad
+R05,go on,,No trigger in available samples,good
+R06,go on,,No trigger in available samples,good
+R07,go on,,No trigger in available samples,good
+R08,stop,3,/v1/catalogue over 200 ms (5/1047 vs 6/134),bad
+R09,go on,,No trigger in available samples,good
+R10,go on,,No trigger in available samples,good
+R11,go on,,No trigger in available samples,good
+R12,stop,6,/v1/auth/refresh 4xx (2/147 vs 20/133),bad
+R13,go on,,No trigger in available samples,good
+R14,go on,,No trigger in available samples,good
+R15,go on,,No trigger in available samples,good
+R16,go on,,No trigger in available samples,good
+R17,stop,3,/v1/catalogue 5xx (0/1120 vs 4/190),bad
+R18,go on,,No trigger in available samples,good
+R19,go on,,No trigger in available samples,good
+R20,go on,,No trigger in available samples,good
+R21,go on,,No trigger in available samples,good
+R22,stop,3,/v1/search over 200 ms (128/642 vs 52/108),bad
+R23,go on,,No trigger in available samples,good
+R24,go on,,No trigger in available samples,good
+R25,go on,,No trigger in available samples,good
+R26,stop,6,/v1/playback over 200 ms (20/815 vs 21/247),bad
+R27,go on,,No trigger in available samples,good
+R28,go on,,No trigger in available samples,good
+R29,go on,,No trigger in available samples,good
+R30,go on,,No trigger in available samples,bad
+R31,go on,,No trigger in available samples,good
+R32,go on,,No trigger in available samples,good
+R33,stop,3,/v1/playback over 200 ms (43/982 vs 24/179),bad
+R34,go on,,No trigger in available samples,good
+R35,go on,,No trigger in available samples,good
+R36,go on,,No trigger in available samples,good
+R37,go on,,No trigger in available samples,bad
+R38,go on,,No trigger in available samples,good
+R39,stop,3,/v1/catalogue 5xx (4/1400 vs 21/257),bad
+R40,go on,,No trigger in available samples,good

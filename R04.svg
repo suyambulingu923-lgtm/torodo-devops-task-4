@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" font-family="Arial,sans-serif" fill="#17304b">
+<rect width="780" height="390" fill="#f7fafc"/>
+<text x="28" y="36" font-size="23" font-weight="bold">R04  /  Bad release</text>
+<text x="28" y="64" font-size="15">5xx errors as a share of all requests</text>
+<text x="461" y="38" fill="#146a9c">– – Old version</text>
+<text x="610" y="38" fill="#bc491b">━━ New version</text>
+<path d="M76 320h644" stroke="#cedae5"/><text x="62" y="325" text-anchor="end">0%</text>
+<path d="M76 257.5h644" stroke="#cedae5"/><text x="62" y="262.5" text-anchor="end">0.5%</text>
+<path d="M76 195h644" stroke="#cedae5"/><text x="62" y="200" text-anchor="end">1%</text>
+<path d="M76 132.5h644" stroke="#cedae5"/><text x="62" y="137.5" text-anchor="end">1.5%</text>
+<path d="M76 70h644" stroke="#cedae5"/><text x="62" y="75" text-anchor="end">2%</text>
+<text x="76.0" y="347" text-anchor="middle">0</text>
+<text x="183.33333333333331" y="347" text-anchor="middle">1</text>
+<text x="290.66666666666663" y="347" text-anchor="middle">2</text>
+<text x="398.0" y="347" text-anchor="middle">3</text>
+<text x="505.3333333333333" y="347" text-anchor="middle">4</text>
+<text x="612.6666666666666" y="347" text-anchor="middle">5</text>
+<text x="720.0" y="347" text-anchor="middle">6</text>
+<path d="M505.3333333333333 77V320" stroke="#623c86" stroke-dasharray="3 4"/><text x="513.3333333333333" y="87" fill="#623c86">Stop at 4</text>
+<polyline points="76.0,307.53738783649055 183.33333333333331,313.8423645320197 290.66666666666663,313.7841869716559 398.0,294.6450304259635 505.3333333333333,301.68050806057647 612.6666666666666,320.0 720.0,308.404452690167" stroke="#146a9c" stroke-width="3" stroke-dasharray="7 4" fill="none"/>
+<circle cx="76.0" cy="307.53738783649055" r="4" fill="#146a9c"/>
+<circle cx="183.33333333333331" cy="313.8423645320197" r="4" fill="#146a9c"/>
+<circle cx="290.66666666666663" cy="313.7841869716559" r="4" fill="#146a9c"/>
+<circle cx="398.0" cy="294.6450304259635" r="4" fill="#146a9c"/>
+<circle cx="505.3333333333333" cy="301.68050806057647" r="4" fill="#146a9c"/>
+<circle cx="612.6666666666666" cy="320.0" r="4" fill="#146a9c"/>
+<circle cx="720.0" cy="308.404452690167" r="4" fill="#146a9c"/>
+<polyline points="76.0,320.0 183.33333333333331,205.84474885844747 290.66666666666663,320.0 398.0,195.62189054726366 505.3333333333333,105.40772532188839 612.6666666666666,165.09056244041943 720.0,104.89483747609941" stroke="#bc491b" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<circle cx="76.0" cy="320.0" r="4" fill="#bc491b"/>
+<circle cx="183.33333333333331" cy="205.84474885844747" r="4" fill="#bc491b"/>
+<circle cx="290.66666666666663" cy="320.0" r="4" fill="#bc491b"/>
+<circle cx="398.0" cy="195.62189054726366" r="4" fill="#bc491b"/>
+<circle cx="505.3333333333333" cy="105.40772532188839" r="4" fill="#bc491b"/>
+<circle cx="612.6666666666666" cy="165.09056244041943" r="4" fill="#bc491b"/>
+<circle cx="720.0" cy="104.89483747609941" r="4" fill="#bc491b"/>
+<text x="398" y="377" text-anchor="middle">Minute since rollout began</text></svg>

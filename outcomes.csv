@@ -1,0 +1,41 @@
+run_id,outcome,found_by,notes
+R01,good,none,
+R02,good,none,
+R03,good,none,
+R04,bad,canary-human,Playback failed for some users. A person saw the error graph and rolled back.
+R05,good,none,
+R06,good,none,
+R07,good,none,
+R08,bad,incident,About 1 in 20 requests became very slow (database lock). Found by users after full rollout.
+R09,good,none,
+R10,good,none,
+R11,good,none,
+R12,bad,incident,Token refresh returned 401 for valid tokens; many users were logged out after full rollout.
+R13,good,none,
+R14,good,none,
+R15,good,none,
+R16,good,none,
+R17,bad,canary-human,Errors on every route after a config typo. Rolled back by a person.
+R18,good,none,
+R19,good,none,
+R20,good,none,
+R21,good,none,
+R22,bad,incident,Search became about 60% slower (missing index). Complaints after full rollout.
+R23,good,none,
+R24,good,none,
+R25,good,none,
+R26,bad,canary-human,Memory leak: errors grew minute by minute. Rolled back by a person.
+R27,good,none,
+R28,good,none,
+R29,good,none,
+R30,bad,incident,"Catalogue errors for some series pages. Night deploy, noticed next morning."
+R31,good,none,
+R32,good,none,
+R33,bad,incident,Every route about 30% slower (logging change). Found in the weekly review.
+R34,good,none,
+R35,good,none,
+R36,good,none,
+R37,bad,canary-human,Creator uploads failing. A creator reported it during the rollout.
+R38,good,none,
+R39,bad,canary-human,Canary process crashed and restarted every few minutes. Rolled back by a person.
+R40,good,none,
